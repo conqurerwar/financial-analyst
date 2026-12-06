@@ -1,0 +1,31 @@
+# Environment variables & secrets (NEVER commit .env)
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Python virtual environments & caches
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local databases, Chroma vector store & uploaded PDFs
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend dependencies & build artifacts
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
